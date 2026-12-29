@@ -25,6 +25,7 @@
 ```cpp
 #include <iostream>
 #include "CPPChinese.h"
+正在使用 命名空间 标准;
 
 浮点型 相除(浮点型 a, 浮点型 b) {
     如果 (b == 0) {
@@ -34,8 +35,12 @@
 }
 
 整型 主函数() {
-    正在使用 命名空间 标准;
-    输出 << 相除(10, 2) << 结尾换行;
+    尝试{
+    	输出 << 除法(1, 1) << 结尾换行;
+    }
+    捕获 (常量 字符* 异常对象) {
+	    输出 << 异常对象 << 结尾换行;
+    }
     返回 0;
 }
 ```
@@ -44,8 +49,9 @@
 
 ```cpp
 #include <iostream>
+using namespace std;
 
-double 相除(double a, double b) {
+double division(double a, double b) {
     if (b == 0) {
         throw "被除数为0";
     }
@@ -53,8 +59,12 @@ double 相除(double a, double b) {
 }
 
 int main() {
-    using namespace std;
-    cout << 相除(10, 2) << endl;
+    try {
+    	division(1,0);
+    }
+    catch (const char* e) {
+	    cout << e << endl;
+    }
     return 0;
 }
 ```
