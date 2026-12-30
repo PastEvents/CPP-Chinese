@@ -1,0 +1,14 @@
+#pragma once
+// ============================================================================
+// cppzh/future —— 汉化版 <future>（异步与未来）
+// 用法：#include <cppzh/future>
+// 内部已包含：<future>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <future>
+
+#include "core"
+
+#define 未来 future
+#define 承诺 promise
+#define 异步 async

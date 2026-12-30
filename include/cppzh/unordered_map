@@ -1,0 +1,14 @@
+#pragma once
+// ============================================================================
+// cppzh/unordered_map —— 汉化版 <unordered_map>（无序映射）
+// 用法：#include <cppzh/unordered_map>
+// 内部已包含：<unordered_map>、<cppzh/core>、<cppzh/iterator>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <unordered_map>
+
+#include "core"
+#include "iterator"
+
+#define 无序映射 unordered_map
+#define 无序多重映射 unordered_multimap

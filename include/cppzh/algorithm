@@ -1,0 +1,39 @@
+#pragma once
+// ============================================================================
+// cppzh/algorithm —— 汉化版 <algorithm>（算法）
+// 用法：#include <cppzh/algorithm>
+// 内部已包含：<algorithm>、<cppzh/core>、<cppzh/utility>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <algorithm>
+
+#include "core"
+#include "utility"
+
+#define 排序 sort
+#define 稳定排序 stable_sort
+#define 反转 reverse
+#define 查找 find
+#define 条件查找 find_if
+#define 计数 count
+#define 条件计数 count_if
+#define 最小 min
+#define 最大 max
+#define 最小元素 min_element
+#define 最大元素 max_element
+#define 复制 copy
+#define 填充 fill
+#define 变换 transform
+#define 移除 remove
+#define 条件移除 remove_if
+#define 去重 unique
+#define 下界 lower_bound
+#define 上界 upper_bound
+#define 二分查找 binary_search
+#define 合并 merge
+#define 洗牌 shuffle
+#define 旋转 rotate
+#define 全部满足 all_of
+#define 任意满足 any_of
+#define 均不满足 none_of
+#define 逐个处理 for_each

@@ -1,0 +1,15 @@
+#pragma once
+// ============================================================================
+// cppzh/numeric —— 汉化版 <numeric>（数值算法）
+// 用法：#include <cppzh/numeric>
+// 内部已包含：<numeric>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <numeric>
+
+#include "core"
+
+#define 累加 accumulate
+#define 递增填充 iota
+#define 最大公约数 gcd
+#define 最小公倍数 lcm

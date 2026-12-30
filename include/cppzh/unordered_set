@@ -1,0 +1,14 @@
+#pragma once
+// ============================================================================
+// cppzh/unordered_set —— 汉化版 <unordered_set>（无序集合）
+// 用法：#include <cppzh/unordered_set>
+// 内部已包含：<unordered_set>、<cppzh/core>、<cppzh/iterator>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <unordered_set>
+
+#include "core"
+#include "iterator"
+
+#define 无序集合 unordered_set
+#define 无序多重集合 unordered_multiset

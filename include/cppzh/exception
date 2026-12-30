@@ -1,0 +1,12 @@
+#pragma once
+// ============================================================================
+// cppzh/exception —— 汉化版 <exception>（异常基类）
+// 用法：#include <cppzh/exception>
+// 内部已包含：<exception>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <exception>
+
+#include "core"
+
+#define 异常 exception

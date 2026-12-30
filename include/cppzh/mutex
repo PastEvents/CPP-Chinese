@@ -1,0 +1,16 @@
+#pragma once
+// ============================================================================
+// cppzh/mutex —— 汉化版 <mutex>（互斥量）
+// 用法：#include <cppzh/mutex>
+// 内部已包含：<mutex>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <mutex>
+
+#include "core"
+
+#define 互斥量 mutex
+#define 递归互斥量 recursive_mutex
+#define 锁守卫 lock_guard
+#define 唯一锁 unique_lock
+#define 作用域锁 scoped_lock

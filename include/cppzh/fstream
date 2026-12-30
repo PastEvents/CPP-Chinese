@@ -1,0 +1,14 @@
+#pragma once
+// ============================================================================
+// cppzh/fstream —— 汉化版 <fstream>（文件流）
+// 用法：#include <cppzh/fstream>
+// 内部已包含：<fstream>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <fstream>
+
+#include "core"
+
+#define 文件流 fstream
+#define 文件输入流 ifstream
+#define 文件输出流 ofstream

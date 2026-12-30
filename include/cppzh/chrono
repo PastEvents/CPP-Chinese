@@ -1,0 +1,20 @@
+#pragma once
+// ============================================================================
+// cppzh/chrono —— 汉化版 <chrono>（时间与时长）
+// 用法：#include <cppzh/chrono>
+// 内部已包含：<chrono>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <chrono>
+
+#include "core"
+
+#define 持续时间 duration
+#define 时间点 time_point
+#define 计时时钟 steady_clock
+#define 高精度时钟 high_resolution_clock
+#define 系统时钟 system_clock
+#define 毫秒 milliseconds
+#define 秒 seconds
+#define 分钟 minutes
+#define 小时 hours

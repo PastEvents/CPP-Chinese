@@ -1,81 +1,12 @@
 #pragma once
-// »ù´¡¹Ø¼ü×Ö
-#define ÕıÔÚÊ¹ÓÃ using
-#define ÃüÃû¿Õ¼ä namespace
-#define ±ê×¼ std
+// ============================================================================
+// CPPChinese.h â€”â€” æ—§ç‰ˆå•å¤´å…¼å®¹å…¥å£ï¼ˆå·²æ‹†åˆ†ä¸º include/cppzh/ ä¸‹çš„æ¨¡å—åŒ–æ±‰åŒ–å¤´ï¼‰
+// æœ¬æ–‡ä»¶ç­‰ä»·äºï¼š#include <cppzh/all>ï¼ˆéœ€åŒæ—¶ä¿ç•™ include/ ç›®å½•ï¼‰
+// æ–°ä»£ç å»ºè®®ç›´æ¥æŒ‰éœ€åŒ…å«æ±‰åŒ–ç‰ˆæ ‡å‡†å¤´ï¼Œä¾‹å¦‚ï¼š
+//     #include <cppzh/iostream>
+//     #include <cppzh/vector>
+//     #include <cppzh/algorithm>
+// ç¼–è¯‘æ—¶æŠŠä»“åº“çš„ include ç›®å½•åŠ å…¥å¤´æ–‡ä»¶æœç´¢è·¯å¾„ï¼ˆ-Iinclude æˆ– /Iincludeï¼‰ã€‚
+// ============================================================================
 
-#define ÕûĞÍ int
-#define ¸¡µãĞÍ double
-#define ×Ö·û char
-#define ¿Õ void
-#define ²¼¶û bool
-#define Õæ true
-#define ¼Ù false
-#define ³£Á¿ const
-
-// ¿ØÖÆÁ÷
-#define Èç¹û if
-#define ·ñÔò else
-#define µ± while
-#define Ñ­»· for
-#define ×ö do
-#define Ñ¡Ôñ switch
-#define Çé¿ö case
-#define Ä¬ÈÏ default
-#define Ìø³ö break
-#define ¼ÌĞø continue
-
-// Òì³£
-#define ³¢ÊÔ try
-#define ²¶»ñ catch
-#define Å× throw
-
-// º¯Êı/·µ»Ø
-#define ·µ»Ø return
-#define Ö÷º¯Êı main
-
-// ÊäÈëÊä³ö/±ê×¼¿â³£ÓÃ´Ê
-#define Êä³ö cout
-#define ÊäÈë cin
-#define ´íÎóÊä³ö cerr
-#define ½áÎ²»»ĞĞ endl
-
-// ÀàĞÍÏà¹Ø
-#define ×Ô¶¯ auto
-#define ¶ÌÕûĞÍ short
-#define ³¤ÕûĞÍ long
-#define ÓĞ·ûºÅ signed
-#define ÎŞ·ûºÅ unsigned
-#define µ¥¾«¶È¸¡µã float
-#define ¿ÕÖ¸Õë nullptr
-
-// ÀàÓëÃæÏò¶ÔÏó
-#define Àà class
-#define ½á¹¹Ìå struct
-#define ÁªºÏÌå union
-#define Ã¶¾Ù enum
-#define ¹«¿ª public
-#define Ë½ÓĞ private
-#define ±£»¤ protected
-#define ¾²Ì¬ static
-#define Íâ²¿ extern
-#define ÄÚÁª inline
-#define Ğé virtual
-#define ÓÑÔª friend
-#define Ä£°å template
-#define ÀàĞÍÃû typename
-#define ÀàĞÍ¶¨Òå typedef
-#define ÔËËã·û operator
-#define ±¾¶ÔÏó this
-#define ¿É±ä mutable
-#define ÏÔÊ½ explicit
-#define Ò×±ä volatile
-
-// ÄÚ´æÓëÆäËü
-#define ´óĞ¡ sizeof
-#define ĞÂ½¨ new
-#define É¾³ı delete
-#define Ìø×ª goto
-#define ¼Ä´æÆ÷ register
-
-
+#include "include/cppzh/all"

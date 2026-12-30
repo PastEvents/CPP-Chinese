@@ -1,0 +1,13 @@
+#pragma once
+// ============================================================================
+// cppzh/list —— 汉化版 <list>（双向链表）
+// 用法：#include <cppzh/list>
+// 内部已包含：<list>、<cppzh/core>、<cppzh/iterator>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <list>
+
+#include "core"
+#include "iterator"
+
+#define 双向链表 list

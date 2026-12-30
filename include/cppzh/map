@@ -1,0 +1,14 @@
+#pragma once
+// ============================================================================
+// cppzh/map —— 汉化版 <map>（有序映射）
+// 用法：#include <cppzh/map>
+// 内部已包含：<map>、<cppzh/core>、<cppzh/iterator>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <map>
+
+#include "core"
+#include "iterator"
+
+#define 映射 map
+#define 多重映射 multimap

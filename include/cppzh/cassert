@@ -1,0 +1,12 @@
+#pragma once
+// ============================================================================
+// cppzh/cassert —— 汉化版 <cassert>（断言）
+// 用法：#include <cppzh/cassert>
+// 内部已包含：<cassert>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <cassert>
+
+#include "core"
+
+#define 断言 assert

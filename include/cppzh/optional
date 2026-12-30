@@ -1,0 +1,12 @@
+#pragma once
+// ============================================================================
+// cppzh/optional —— 汉化版 <optional>（可选值）
+// 用法：#include <cppzh/optional>
+// 内部已包含：<optional>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <optional>
+
+#include "core"
+
+#define 可选 optional

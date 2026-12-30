@@ -1,0 +1,13 @@
+#pragma once
+// ============================================================================
+// cppzh/forward_list —— 汉化版 <forward_list>（单向链表）
+// 用法：#include <cppzh/forward_list>
+// 内部已包含：<forward_list>、<cppzh/core>、<cppzh/iterator>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <forward_list>
+
+#include "core"
+#include "iterator"
+
+#define 单向链表 forward_list

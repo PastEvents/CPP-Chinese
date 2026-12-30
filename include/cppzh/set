@@ -1,0 +1,14 @@
+#pragma once
+// ============================================================================
+// cppzh/set —— 汉化版 <set>（有序集合）
+// 用法：#include <cppzh/set>
+// 内部已包含：<set>、<cppzh/core>、<cppzh/iterator>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <set>
+
+#include "core"
+#include "iterator"
+
+#define 集合 set
+#define 多重集合 multiset

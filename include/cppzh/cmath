@@ -1,0 +1,24 @@
+#pragma once
+// ============================================================================
+// cppzh/cmath —— 汉化版 <cmath> + <cstdlib>（数学函数）
+// 用法：#include <cppzh/cmath>
+// 内部已包含：<cmath>、<cstdlib>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <cmath>
+#include <cstdlib>
+
+#include "core"
+
+#define 绝对值 abs
+#define 平方根 sqrt
+#define 幂 pow
+#define 向下取整 floor
+#define 向上取整 ceil
+#define 四舍五入 round
+#define 对数 log
+#define 常用对数 log10
+#define 指数 exp
+#define 正弦 sin
+#define 余弦 cos
+#define 正切 tan

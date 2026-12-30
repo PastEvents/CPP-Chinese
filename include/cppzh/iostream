@@ -1,0 +1,24 @@
+#pragma once
+// ============================================================================
+// cppzh/iostream —— 汉化版 <iostream>（标准输入输出流）
+// 用法：#include <cppzh/iostream>
+// 内部已包含：<iostream>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <iostream>
+
+#include "core"
+
+#define 输出 cout
+#define 输入 cin
+#define 错误输出 cerr
+#define 日志输出 clog
+#define 结尾换行 endl
+#define 输出流 ostream
+#define 输入流 istream
+#define 输入输出流 iostream
+#define 宽输出 wcout
+#define 宽输入 wcin
+#define 宽错误输出 wcerr
+#define 宽输出流 wostream
+#define 宽输入流 wistream

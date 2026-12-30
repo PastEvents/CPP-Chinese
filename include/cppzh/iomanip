@@ -1,0 +1,19 @@
+#pragma once
+// ============================================================================
+// cppzh/iomanip —— 汉化版 <iomanip>（格式化输出）
+// 用法：#include <cppzh/iomanip>
+// 内部已包含：<iomanip>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <iomanip>
+
+#include "core"
+
+#define 设置宽度 setw
+#define 设置精度 setprecision
+#define 设置填充 setfill
+#define 定点 fixed
+#define 科学计数 scientific
+#define 十六进制 hex
+#define 十进制 dec
+#define 八进制 oct

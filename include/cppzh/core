@@ -1,0 +1,141 @@
+#pragma once
+// ============================================================================
+// cppzh/core —— 汉化版 核心语言
+// 用法：#include <cppzh/core>
+// 不包含任何标准库头文件；被所有 cppzh/* 汉化头自动包含，也可单独使用。
+// 纯语言关键字：不需要任何标准库头文件；被其他汉化模块自动包含以提供统一写法。
+// ============================================================================
+
+// ---------------------------------------------------------------------------
+// 基础类型与字面量
+// ---------------------------------------------------------------------------
+#define 整型 int
+#define 浮点型 double
+#define 单精度浮点 float
+#define 字符 char
+#define 宽字符 wchar_t
+#define 字符8 char8_t
+#define 字符16 char16_t
+#define 字符32 char32_t
+#define 布尔 bool
+#define 空 void
+#define 真 true
+#define 假 false
+#define 空指针 nullptr
+#define 常量 const
+#define 常量表达式 constexpr
+#define 常量求值 consteval
+#define 常量初始化 constinit
+#define 自动 auto
+#define 短整型 short
+#define 长整型 long
+#define 有符号 signed
+#define 无符号 unsigned
+
+// ---------------------------------------------------------------------------
+// 声明限定符与存储类别
+// ---------------------------------------------------------------------------
+#define 静态 static
+#define 外部 extern
+#define 内联 inline
+#define 线程局部 thread_local
+#define 可变 mutable
+#define 易变 volatile
+#define 寄存器 register
+#define 显式 explicit
+#define 虚 virtual
+#define 友元 friend
+#define 覆盖 override
+#define 最终 final
+
+// ---------------------------------------------------------------------------
+// 命名空间与模块
+// ---------------------------------------------------------------------------
+#define 正在使用 using
+#define 命名空间 namespace
+#define 标准 std
+#define 模块 module
+#define 导出 export
+#define 导入 import
+
+// ---------------------------------------------------------------------------
+// 控制流与跳转
+// ---------------------------------------------------------------------------
+#define 如果 if
+#define 否则 else
+#define 当 while
+#define 循环 for
+#define 做 do
+#define 选择 switch
+#define 情况 case
+#define 默认 default
+#define 跳出 break
+#define 继续 continue
+#define 跳转 goto
+#define 返回 return
+#define 主函数 main
+
+// ---------------------------------------------------------------------------
+// 异常与断言（语言关键字）
+// ---------------------------------------------------------------------------
+#define 尝试 try
+#define 捕获 catch
+#define 抛 throw
+#define 无异常 noexcept
+#define 静态断言 static_assert
+
+// ---------------------------------------------------------------------------
+// 类、对象与内存
+// ---------------------------------------------------------------------------
+#define 类 class
+#define 结构体 struct
+#define 联合体 union
+#define 枚举 enum
+#define 公开 public
+#define 私有 private
+#define 保护 protected
+#define 模板 template
+#define 类型名 typename
+#define 类型定义 typedef
+#define 运算符 operator
+#define 本对象 this
+#define 声明类型 decltype
+#define 类型标识 typeid
+#define 大小 sizeof
+#define 对齐为 alignas
+#define 对齐值 alignof
+#define 新建 new
+#define 删除 delete
+#define 汇编 asm
+
+// ---------------------------------------------------------------------------
+// 类型转换
+// ---------------------------------------------------------------------------
+#define 静态转换 static_cast
+#define 动态转换 dynamic_cast
+#define 常量转换 const_cast
+#define 重解释转换 reinterpret_cast
+
+// ---------------------------------------------------------------------------
+// 替代记号（逻辑/位运算关键字）
+// ---------------------------------------------------------------------------
+#define 与 and
+#define 或 or
+#define 非 not
+#define 异或 xor
+#define 按位与 bitand
+#define 按位或 bitor
+#define 按位取反 compl
+#define 与赋值 and_eq
+#define 或赋值 or_eq
+#define 异或赋值 xor_eq
+#define 不等于 not_eq
+
+// ---------------------------------------------------------------------------
+// C++20 概念与协程
+// ---------------------------------------------------------------------------
+#define 概念 concept
+#define 要求 requires
+#define 协程等待 co_await
+#define 协程让出 co_yield
+#define 协程返回 co_return

@@ -1,0 +1,12 @@
+#pragma once
+// ============================================================================
+// cppzh/variant —— 汉化版 <variant>（变体）
+// 用法：#include <cppzh/variant>
+// 内部已包含：<variant>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <variant>
+
+#include "core"
+
+#define 变体 variant

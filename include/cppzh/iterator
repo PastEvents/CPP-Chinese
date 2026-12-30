@@ -1,0 +1,23 @@
+#pragma once
+// ============================================================================
+// cppzh/iterator —— 汉化版 <iterator>（迭代器）
+// 用法：#include <cppzh/iterator>
+// 内部已包含：<iterator>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <iterator>
+
+#include "core"
+
+#define 迭代器 iterator
+#define 常量迭代器 const_iterator
+#define 反向迭代器 reverse_iterator
+#define 常量反向迭代器 const_reverse_iterator
+#define 开始 begin
+#define 结束 end
+#define 下一个 next
+#define 上一个 prev
+#define 距离 distance
+#define 前进 advance
+#define 尾部插入器 back_inserter
+#define 插入器 inserter

@@ -1,0 +1,12 @@
+#pragma once
+// ============================================================================
+// cppzh/typeinfo —— 汉化版 <typeinfo>（类型信息）
+// 用法：#include <cppzh/typeinfo>
+// 内部已包含：<typeinfo>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <typeinfo>
+
+#include "core"
+
+#define 转换失败 bad_cast

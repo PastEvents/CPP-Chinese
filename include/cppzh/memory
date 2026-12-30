@@ -1,0 +1,17 @@
+#pragma once
+// ============================================================================
+// cppzh/memory —— 汉化版 <memory>（智能指针与分配器）
+// 用法：#include <cppzh/memory>
+// 内部已包含：<memory>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <memory>
+
+#include "core"
+
+#define 唯一指针 unique_ptr
+#define 共享指针 shared_ptr
+#define 弱指针 weak_ptr
+#define 创建唯一指针 make_unique
+#define 创建共享指针 make_shared
+#define 分配器 allocator

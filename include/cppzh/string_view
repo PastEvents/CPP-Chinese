@@ -1,0 +1,13 @@
+#pragma once
+// ============================================================================
+// cppzh/string_view —— 汉化版 <string_view>（字符串视图）
+// 用法：#include <cppzh/string_view>
+// 内部已包含：<string_view>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <string_view>
+
+#include "core"
+
+#define 字符串视图 string_view
+#define 宽字符串视图 wstring_view

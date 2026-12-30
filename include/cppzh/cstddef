@@ -1,0 +1,15 @@
+#pragma once
+// ============================================================================
+// cppzh/cstddef —— 汉化版 <cstddef>（基础定义）
+// 用法：#include <cppzh/cstddef>
+// 内部已包含：<cstddef>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <cstddef>
+
+#include "core"
+
+#define 空值 NULL
+#define 大小类型 size_t
+#define 指针差类型 ptrdiff_t
+#define 空指针类型 nullptr_t

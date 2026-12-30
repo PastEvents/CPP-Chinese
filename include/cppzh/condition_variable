@@ -1,0 +1,12 @@
+#pragma once
+// ============================================================================
+// cppzh/condition_variable —— 汉化版 <condition_variable>（条件变量）
+// 用法：#include <cppzh/condition_variable>
+// 内部已包含：<condition_variable>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <condition_variable>
+
+#include "core"
+
+#define 条件变量 condition_variable

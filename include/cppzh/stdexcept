@@ -1,0 +1,21 @@
+#pragma once
+// ============================================================================
+// cppzh/stdexcept —— 汉化版 <stdexcept>（标准异常）
+// 用法：#include <cppzh/stdexcept>
+// 内部已包含：<stdexcept>、<cppzh/core>、<cppzh/exception>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <stdexcept>
+
+#include "core"
+#include "exception"
+
+#define 运行时错误 runtime_error
+#define 逻辑错误 logic_error
+#define 无效参数 invalid_argument
+#define 越界 out_of_range
+#define 长度错误 length_error
+#define 定义域错误 domain_error
+#define 范围错误 range_error
+#define 上溢错误 overflow_error
+#define 下溢错误 underflow_error

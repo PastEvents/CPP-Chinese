@@ -1,0 +1,16 @@
+#pragma once
+// ============================================================================
+// cppzh/utility —— 汉化版 <utility>（工具）
+// 用法：#include <cppzh/utility>
+// 内部已包含：<utility>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <utility>
+
+#include "core"
+
+#define 对 pair
+#define 交换 swap
+#define 移动 move
+#define 转发 forward
+#define 创建对 make_pair

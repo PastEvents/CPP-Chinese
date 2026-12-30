@@ -1,0 +1,13 @@
+#pragma once
+// ============================================================================
+// cppzh/tuple —— 汉化版 <tuple>（元组）
+// 用法：#include <cppzh/tuple>
+// 内部已包含：<tuple>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <tuple>
+
+#include "core"
+
+#define 元组 tuple
+#define 创建元组 make_tuple

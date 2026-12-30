@@ -1,0 +1,15 @@
+# 构建产物
+*.exe
+*.o
+*.obj
+*.out
+test_all
+hello
+stl_demo
+
+# 编辑器 / 系统
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

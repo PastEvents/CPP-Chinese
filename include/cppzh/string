@@ -1,0 +1,26 @@
+#pragma once
+// ============================================================================
+// cppzh/string —— 汉化版 <string>（字符串）
+// 用法：#include <cppzh/string>
+// 内部已包含：<string>、<cppzh/core>
+// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// ============================================================================
+#include <string>
+
+#include "core"
+
+#define 字符串 string
+#define 宽字符串 wstring
+#define 字符串8 u8string
+#define 字符串16 u16string
+#define 字符串32 u32string
+#define 转字符串 to_string
+#define 转宽字符串 to_wstring
+#define 字符串转整型 stoi
+#define 字符串转长整型 stol
+#define 字符串转长长整型 stoll
+#define 字符串转无符号整型 stoul
+#define 字符串转无符号长长整型 stoull
+#define 字符串转浮点型 stod
+#define 字符串转单精度浮点 stof
+#define 读取行 getline
