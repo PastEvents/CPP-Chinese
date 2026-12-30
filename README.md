@@ -1,6 +1,7 @@
 # CPP-Chinese
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/PastEvents/CPP-Chinese/actions/workflows/ci.yml/badge.svg)](https://github.com/PastEvents/CPP-Chinese/actions/workflows/ci.yml)
 
 C++ 中文化头文件：通过中文宏映射，让 C++ 代码可以使用中文关键字与常用标准库名称。
 
