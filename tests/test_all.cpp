@@ -1,7 +1,8 @@
 // ============================================================================
 //  CPP-Chinese 综合测试：覆盖全部汉化模块
-//  说明：本文件不直接 include 任何原始标准头，只包含 <cppzh/*> 汉化版头文件；
-//        原始 <iostream>、<vector> 等均由对应汉化头在内部自动引入。
+//  说明：已提供中文映射的标准库一律只包含 <cppzh/*> 汉化头，
+//        原始 <iostream>、<vector> 等由对应汉化头在内部自动引入；
+//        没有中文映射的 <coroutine>、<random> 直接包含原版头。
 //  编译：g++ -std=c++20 -Wall -Wextra -Werror -pthread -Iinclude tests/test_all.cpp -o test_all
 // ============================================================================
 #include <cppzh/core>
@@ -33,10 +34,7 @@
 #include <cppzh/any>
 #include <cppzh/span>
 #include <cppzh/memory>
-#include <cppzh/new>
-#include <cppzh/exception>
 #include <cppzh/stdexcept>
-#include <cppzh/typeinfo>
 #include <cppzh/algorithm>
 #include <cppzh/numeric>
 #include <cppzh/cmath>
@@ -47,8 +45,10 @@
 #include <cppzh/condition_variable>
 #include <cppzh/atomic>
 #include <cppzh/future>
-#include <cppzh/coroutine>
-#include <cppzh/random>
+
+// 以下标准设施没有中文映射，直接使用原版头
+#include <coroutine>
+#include <random>
 
 正在使用 命名空间 标准;
 正在使用 命名空间 标准::chrono;
@@ -290,7 +290,6 @@
     布尔 布尔值 = 真;
     字符 字符值 = 'A';
     自动 空指针值 = 空指针;
-    整型* 空值指针 = 空值;
     宽字符 宽的字符 = L'中';
     字符8 八位字符 = u8'a';
     字符16 十六位字符 = u'中';
@@ -298,7 +297,7 @@
     自动 自动值 = 10;
     常量 整型 常量值 = 9;
     (空)短值; (空)长值; (空)无符号值; (空)有符号值; (空)单值; (空)双值;
-    (空)布尔值; (空)字符值; (空)空指针值; (空)空值指针; (空)宽的字符;
+    (空)布尔值; (空)字符值; (空)空指针值; (空)宽的字符;
     (空)八位字符; (空)十六位字符; (空)三十二位字符; (空)常量值;
     断言(自动值 == 10 && 真 && !假);
 

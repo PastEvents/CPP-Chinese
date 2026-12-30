@@ -1,15 +1,18 @@
 #pragma once
 // ============================================================================
-// cppzh/stdexcept —— 汉化版 <stdexcept>（标准异常）
+// cppzh/stdexcept —— 汉化版标准异常
 // 用法：#include <cppzh/stdexcept>
-// 内部已包含：<stdexcept>、<cppzh/core>、<cppzh/exception>
-// 只需 include 本汉化头：原始标准头已在文件开头自动引入，无需再手动 include。
+// 内部已包含：<stdexcept>、<exception>、<new>、<typeinfo>、<cppzh/core>
+// 覆盖 <stdexcept>、<exception>、<new>、<typeinfo> 中的常用异常类型。
 // ============================================================================
 #include <stdexcept>
+#include <exception>
+#include <new>
+#include <typeinfo>
 
 #include "core"
-#include "exception"
 
+#define 异常 exception
 #define 运行时错误 runtime_error
 #define 逻辑错误 logic_error
 #define 无效参数 invalid_argument
@@ -19,3 +22,5 @@
 #define 范围错误 range_error
 #define 上溢错误 overflow_error
 #define 下溢错误 underflow_error
+#define 分配失败 bad_alloc
+#define 转换失败 bad_cast

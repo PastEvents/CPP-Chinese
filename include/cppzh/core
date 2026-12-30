@@ -41,7 +41,6 @@
 #define 线程局部 thread_local
 #define 可变 mutable
 #define 易变 volatile
-#define 寄存器 register
 #define 显式 explicit
 #define 虚 virtual
 #define 友元 friend
@@ -49,14 +48,11 @@
 #define 最终 final
 
 // ---------------------------------------------------------------------------
-// 命名空间与模块
+// 命名空间
 // ---------------------------------------------------------------------------
 #define 正在使用 using
 #define 命名空间 namespace
 #define 标准 std
-#define 模块 module
-#define 导出 export
-#define 导入 import
 
 // ---------------------------------------------------------------------------
 // 控制流与跳转
@@ -106,7 +102,6 @@
 #define 对齐值 alignof
 #define 新建 new
 #define 删除 delete
-#define 汇编 asm
 
 // ---------------------------------------------------------------------------
 // 类型转换
